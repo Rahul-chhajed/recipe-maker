@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+ultralytics
+pillow
+opencv-python
+python-multipart
+SQLAlchemy
+bcrypt
+python-jose[cryptography]
+psycopg2-binary
+pydantic
+slowapi
