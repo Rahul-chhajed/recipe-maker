@@ -10,3 +10,5 @@ python-jose[cryptography]
 psycopg2-binary
 pydantic
 slowapi
+python-dotenv
+google-generativeai
